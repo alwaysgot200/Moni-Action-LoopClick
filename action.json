@@ -1,0 +1,138 @@
+{
+  "applies_to": [],
+  "compat": {
+    "arch": [
+      "any"
+    ],
+    "host": ">=1.0.132 <2.0.0",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ]
+  },
+  "display": {
+    "key": "action.name"
+  },
+  "engine": {
+    "name": "lua",
+    "version": "5.4"
+  },
+  "entry": "main.lua",
+  "id": "3a5630cc1b1540d58d1b5901714cf088",
+  "options": {
+    "click_interval_ms": {
+      "default": 5000,
+      "help_key": "opt.click_interval_ms.help",
+      "label_key": "opt.click_interval_ms",
+      "max": 10000,
+      "min": 0,
+      "type": "integer"
+    },
+    "click_step_px": {
+      "default": 100,
+      "help_key": "opt.click_step_px.help",
+      "label_key": "opt.click_step_px",
+      "max": 2000,
+      "min": 1,
+      "type": "integer"
+    },
+    "clicks_per_round": {
+      "default": 5,
+      "help_key": "opt.clicks_per_round.help",
+      "label_key": "opt.clicks_per_round",
+      "max": 20,
+      "min": 1,
+      "type": "integer"
+    },
+    "edge_fallback": {
+      "default": "marker",
+      "help_key": "opt.edge_fallback.help",
+      "label_key": "opt.edge_fallback",
+      "type": "enum",
+      "values": [
+        "marker",
+        "window"
+      ]
+    },
+    "edge_tolerance_px": {
+      "default": 2,
+      "help_key": "opt.edge_tolerance_px.help",
+      "label_key": "opt.edge_tolerance_px",
+      "max": 64,
+      "min": 0,
+      "type": "integer"
+    },
+    "humanize": {
+      "default": "normal",
+      "help_key": "opt.humanize.help",
+      "label_key": "opt.humanize",
+      "type": "enum",
+      "values": [
+        "off",
+        "low",
+        "normal",
+        "high"
+      ]
+    },
+    "left_offset_px": {
+      "default": 50,
+      "help_key": "opt.left_offset_px.help",
+      "label_key": "opt.left_offset_px",
+      "max": 2000,
+      "min": 0,
+      "type": "integer"
+    },
+    "max_cycles": {
+      "default": 0,
+      "help_key": "opt.max_cycles.help",
+      "label_key": "opt.max_cycles",
+      "max": 100000,
+      "min": 0,
+      "type": "integer"
+    },
+    "rounds": {
+      "default": 5,
+      "help_key": "opt.rounds.help",
+      "label_key": "opt.rounds",
+      "max": 100,
+      "min": 1,
+      "type": "integer"
+    },
+    "scroll_back_steps": {
+      "default": 30,
+      "help_key": "opt.scroll_back_steps.help",
+      "label_key": "opt.scroll_back_steps",
+      "max": 200,
+      "min": 0,
+      "type": "integer"
+    },
+    "scroll_delta": {
+      "default": -3,
+      "help_key": "opt.scroll_delta.help",
+      "label_key": "opt.scroll_delta",
+      "max": 50,
+      "min": -50,
+      "type": "integer"
+    },
+    "stop_on_user_input": {
+      "default": true,
+      "help_key": "opt.stop_on_user_input.help",
+      "label_key": "opt.stop_on_user_input",
+      "type": "boolean"
+    }
+  },
+  "permissions": [
+    "window.read",
+    "monitor.read",
+    "input.inject"
+  ],
+  "schema": "moni-action-v2",
+  "type": "script",
+  "ui": {
+    "click": "info",
+    "group": "tools",
+    "icon": "action"
+  },
+  "version": "1.0.0"
+}
